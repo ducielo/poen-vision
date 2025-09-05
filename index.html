@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PoenVision – Agence Digitale Créative</title>
+  <meta name="description" content="Agence créative spécialisée en webdesign, développement, branding et vidéo.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="PoenVision – Agence Digitale Créative">
+  <meta property="og:description" content="Agence créative spécialisée en webdesign, développement, branding et vidéo.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:image" content="https://example.com/preview.jpg">
+  <meta property="og:url" content="https://votresite.com">
+  <link rel="canonical" href="https://votresite.com">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- TailwindCSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Poppins', 'sans-serif'],
+          },
+          colors: {
+            primary: "#3B82F6",
+            secondary: "#1E40AF",
+            dark: "#111827",
+            light: "#F9FAFB"
+          },
+          container: {
+            center: true,
+            padding: {
+              DEFAULT: '1rem',
+              sm: '2rem',
+              lg: '4rem',
+              xl: '5rem',
+              '2xl': '6rem',
+            },
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- AOS (Animate on Scroll) -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+  <style>
+    html { scroll-behavior: smooth; }
+    .hover-transform {
+      transition: all 0.3s ease;
+    }
+    .hover-transform:hover {
+      transform: translateY(-5px) scale(1.03);
+      box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+    }
+    input, textarea, select { width: 100%; }
+    .hidden-field { display: none; }
+  </style>
+</head>
+<body class="font-sans text-gray-800 bg-white overflow-x-hidden">
+
+<!-- Header -->
+<header class="bg-white/90 backdrop-blur-md shadow-md sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <div class="text-2xl font-bold text-primary">Poen<span class="text-secondary">Vision</span></div>
+    <nav class="hidden md:flex space-x-8 text-sm font-semibold">
+         <a href="#" class="hover:text-primary transition">Tél: (0033) 6 41 54 41 18</a>
+      <a href="#accueil" class="hover:text-primary transition">Accueil</a>
+      <a href="#services" class="hover:text-primary transition">Services</a>
+      <a href="#contact" class="hover:text-primary transition">Contact</a>
+     
+    </nav>
+    <button id="menuToggle" class="md:hidden text-gray-600 focus:outline-none">
+      <i class="fas fa-bars text-2xl"></i>
+    </button>
+  </div>
+  <div id="mobileMenu" class="md:hidden hidden flex-col px-6 pb-4 bg-white space-y-3">
+    <a href="#accueil" class="text-sm font-medium text-gray-700 hover:text-primary">Accueil</a>
+    <a href="#services" class="text-sm font-medium text-gray-700 hover:text-primary">Services</a>
+    <a href="#contact" class="text-sm font-medium text-gray-700 hover:text-primary">Contact</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section id="accueil" class="relative h-screen bg-cover bg-center text-white flex items-center justify-center" style="background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=80');">
+  <div class="absolute inset-0 bg-black/60"></div>
+  <div class="relative text-center px-6" data-aos="fade-up">
+    <h1 class="text-4xl md:text-5xl font-bold mb-6">Des expériences digitales sur mesure</h1>
+    <p class="text-lg md:text-xl mb-8 text-gray-100">Création de solutions web, mobile et vidéo innovantes pour votre marque.</p>
+    <a href="#contact" class="bg-white text-primary font-semibold px-8 py-3 rounded-full shadow hover:bg-gray-100 transition">Demander un devis</a>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="relative py-24 bg-cover bg-center text-white" style="background-image: url('https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=1600&q=80');">
+  <div class="absolute inset-0 bg-black/70 backdrop-blur-sm"></div>
+  <div class="relative max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-16" data-aos="fade-up">Nos Services</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+      <div class="bg-white/10 p-6 rounded-xl shadow-md backdrop-blur hover-transform border border-white/10" data-aos="fade-up">
+        <div class="text-pink-400 text-4xl mb-4"><i class="fas fa-paint-brush"></i></div>
+        <h3 class="text-xl font-semibold mb-2">Webdesign</h3>
+        <p>Designs modernes, intuitifs, conçus pour captiver vos visiteurs.</p>
+      </div>
+      <div class="bg-white/10 p-6 rounded-xl shadow-md backdrop-blur hover-transform border border-white/10" data-aos="fade-up" data-aos-delay="100">
+        <div class="text-indigo-400 text-4xl mb-4"><i class="fas fa-pencil-ruler"></i></div>
+        <h3 class="text-xl font-semibold mb-2">UX-UI Design</h3>
+        <p>Conception centrée utilisateur avec ergonomie et impact.</p>
+      </div>
+      <div class="bg-white/10 p-6 rounded-xl shadow-md backdrop-blur hover-transform border border-white/10" data-aos="fade-up" data-aos-delay="200">
+        <div class="text-blue-400 text-4xl mb-4"><i class="fas fa-laptop-code"></i></div>
+        <h3 class="text-xl font-semibold mb-2">Applications Web</h3>
+        <p>Apps web performantes et évolutives, adaptées à vos besoins métiers.</p>
+      </div>
+      <div class="bg-white/10 p-6 rounded-xl shadow-md backdrop-blur hover-transform border border-white/10" data-aos="fade-up">
+        <div class="text-green-400 text-4xl mb-4"><i class="fas fa-globe"></i></div>
+        <h3 class="text-xl font-semibold mb-2">Sites Web</h3>
+        <p>Sites vitrines, e-commerce ou sur mesure, responsives et performants.</p>
+      </div>
+      <div class="bg-white/10 p-6 rounded-xl shadow-md backdrop-blur hover-transform border border-white/10" data-aos="fade-up" data-aos-delay="100">
+        <div class="text-yellow-400 text-4xl mb-4"><i class="fas fa-mobile-alt"></i></div>
+        <h3 class="text-xl font-semibold mb-2">Applications Mobiles</h3>
+        <p>Applications iOS & Android intuitives et ergonomiques.</p>
+      </div>
+      <div class="bg-white/10 p-6 rounded-xl shadow-md backdrop-blur hover-transform border border-white/10" data-aos="fade-up" data-aos-delay="200">
+        <div class="text-red-400 text-4xl mb-4"><i class="fas fa-video"></i></div>
+        <h3 class="text-xl font-semibold mb-2">Montage Vidéo</h3>
+        <p>Réalisation et montage de vidéos professionnelles pour le digital.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-24 px-4 md:px-0">
+  <div class="max-w-3xl mx-auto" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-center mb-10">Contactez-nous</h2>
+    <form action="contact.php" method="POST" class="grid grid-cols-1 gap-6 bg-white p-6 rounded-lg shadow-md">
+      <input type="text" name="name" placeholder="Nom complet" required class="px-4 py-3 rounded-lg border border-gray-300" />
+      <input type="email" name="email" placeholder="Email" required class="px-4 py-3 rounded-lg border border-gray-300" />
+      <input type="tel" name="phone" placeholder="Téléphone" class="px-4 py-3 rounded-lg border border-gray-300" />
+      <select name="service" required class="px-4 py-3 rounded-lg border border-gray-300">
+        <option value="">Sélectionnez un service</option>
+        <option value="Webdesign">Webdesign</option>
+        <option value="Application Web">Application Web</option>
+        <option value="Mobile">Application Mobile</option>
+        <option value="Vidéo">Montage Vidéo</option>
+      </select>
+      <textarea name="message" rows="4" placeholder="Décrivez votre projet..." required class="px-4 py-3 rounded-lg border border-gray-300"></textarea>
+      <!-- Honeypot anti-spam field -->
+      <input type="text" name="website" class="hidden-field" autocomplete="off">
+      <div class="text-center">
+        <button type="submit" class="bg-primary text-white px-6 py-3 rounded-full hover:bg-secondary">Envoyer</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-gray-400 py-12">
+  <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8 text-sm">
+    <div>
+      <h3 class="text-white text-lg font-bold mb-4">PoenVision</h3>
+      <p>Agence digitale créative à Paris spécialisée en solutions sur mesure.</p>
+    </div>
+    <div>
+      <h4 class="text-white font-semibold mb-4">Services</h4>
+      <ul class="space-y-2">
+        <li><a href="#services" class="hover:text-white transition">Webdesign</a></li>
+        <li><a href="#services" class="hover:text-white transition">Applications</a></li>
+        <li><a href="#services" class="hover:text-white transition">Sites Web</a></li>
+        <li><a href="#services" class="hover:text-white transition">Vidéo</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-white font-semibold mb-4">Navigation</h4>
+      <ul class="space-y-2">
+        <li><a href="#accueil" class="hover:text-white transition">Accueil</a></li>
+        <li><a href="#contact" class="hover:text-white transition">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-white font-semibold mb-4">Contact</h4>
+      <ul class="space-y-2">
+        <li><i class="fas fa-map-marker-alt mr-2"></i> Paris, France</li>
+        <li><i class="fas fa-phone-alt mr-2"></i> +33 06 41 54 41 18</li>
+        <li><i class="fas fa-envelope mr-2"></i> poen-vision@outlook.com</li>
+      </ul>
+      <div class="flex space-x-4 mt-4">
+        <a href="#" class="hover:text-white"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="hover:text-white"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="hover:text-white"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="text-center text-gray-500 mt-8 text-xs">&copy; 2025 PoenVision. Tous droits réservés.</div>
+</footer>
+
+<!-- Scripts -->
+<script src="/main.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init({ duration: 1000, once: true });</script>
+</body>
+</html>

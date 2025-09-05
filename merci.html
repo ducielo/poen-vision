@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merci – PoenVision</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Poppins', 'sans-serif'] },
+          colors: {
+            primary: '#3B82F6',
+            secondary: '#1E40AF',
+            dark: '#111827',
+
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-light font-sans text-dark flex items-center justify-center h-screen px-6">
+  <div class="text-center">
+    <div class="text-6xl text-primary mb-6"><i class="fas fa-check-circle"></i></div>
+    <h1 class="text-3xl md:text-4xl font-bold mb-4">Merci pour votre message !</h1>
+    <p class="text-lg text-gray-700 mb-8">Nous vous contacterons dans les plus brefs délais.</p>
+    <a href="http://127.0.0.1:5500/officiel.html" class="inline-block bg-primary text-white px-6 py-3 rounded-full shadow hover:bg-secondary transition">Retour au site</a>
+  </div>
+
+  <!-- FontAwesome -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js"></script>
+  <script src="/main.js"></script>
+
+</body>
+</html>
